@@ -1,0 +1,43 @@
+name: "Submit a Script"
+description: "Submit a new JS script to the community repository"
+title: "[Script]: "
+labels: ["pending-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for submitting a script! Please provide the details below and paste your code or upload it as a `.zip`/`.txt` file so it can be reviewed and added to the repository.
+
+  - type: input
+    id: script_name
+    attributes:
+      label: "Script Name"
+      placeholder: "e.g., CC tweaker"
+    validations:
+      required: true
+
+  - type: input
+    id: author_name
+    attributes:
+      label: "Author Handle"
+      placeholder: "e.g., @author"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description"
+      description: "What does this script do? Are there any specific iOS versions it requires?"
+      placeholder: "e.g., Changes the time format....\n\n\nTested on iOS: ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: script_code
+    attributes:
+      label: "Script Code / File Upload"
+      description: "Paste your raw JavaScript code here, OR upload your script file (GitHub requires you to compress it or rename it to .txt first)."
+      render: javascript
+    validations:
+      required: true

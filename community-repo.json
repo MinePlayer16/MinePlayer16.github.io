@@ -1,0 +1,15 @@
+{
+  "repoName": "Community Repository",
+  "author": "Cyanide-Arsenic/Community",
+  "tweaks": [
+    {
+      "id": "antonio.appkeepalive",
+      "name": "App KeepAlive",
+      "description": "Keep one running app active in the background with a reversible RunningBoard assertion.",
+      "version": "0.1.0-beta",
+      "author": "@tonypoiz (Antonio)",
+      "symbol": "bolt.horizontal.circle.fill",
+      "scriptURL": "https://raw.githubusercontent.com/MinePlayer16/MinePlayer16.github.io/refs/heads/main/community-tweaks/AppKeepAlive.js"
+    }
+  ]
+}
